@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜传媒有限公司_内容创作与品牌传播_午夜传媒官网</title>
+<meta name="description" content="午夜传媒有限公司专注内容创作、品牌传播与影视制作，提供整合营销、短视频策划与城市文化内容服务，为品牌打造可持续的传播价值。">
+<meta name="keywords" content="午夜传媒有限公司,午夜传媒,内容创作,品牌传播,影视制作">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b3f8f;
+  --brand-2:#5a5fd0;
+  --accent:#e0a83c;
+  --ink:#1e2140;
+  --muted:#5f6479;
+  --bg:#f4f5fb;
+  --card:#ffffff;
+  --line:#e2e4f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,33,64,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+.container{width:min(1120px,92%);margin:0 auto;}
+.skip{position:absolute;left:-999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5em 1em;z-index:99;border-radius:8px;}
+
+/* 顶栏 */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{color:var(--ink);font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent;}
+nav a:hover,nav a:focus{border-bottom-color:var(--accent);text-decoration:none;}
+.search-box{display:flex;gap:.4rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+.search-box button{
+  background:var(--accent);border:0;border-radius:10px;padding:.45rem .85rem;
+  font-size:.9rem;cursor:pointer;color:#2a2105;font-weight:600;
+}
+.search-box button:hover{filter:brightness(1.06);}
+@media(max-width:900px){
+  .search-box{order:3;width:100%;margin-left:0;}
+  .search-box input{flex:1;width:auto;}
+}
+@media(max-width:768px){
+  nav{width:100%;display:none;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;}
+  nav li{border-top:1px solid var(--line);}
+  nav a{display:block;padding:.8rem .2rem;}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#272a63 0%,#3b3f8f 55%,#5a5fd0 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,168,60,.45),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero p{color:#e6e7f7;max-width:44ch;}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:999px;padding:.25rem .9rem;font-size:.85rem;margin-bottom:1rem;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2a2105;}
+.btn-primary:hover{filter:brightness(1.08);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+.hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.3);}
+.hero figcaption{background:rgba(0,0,0,.35);color:#e9eaf9;font-size:.8rem;padding:.5rem .8rem;}
+@media(max-width:768px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+
+/* 通用板块 */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);}
+.eyebrow{
+  color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.g3,.g2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(30,33,64,.14);border-color:#c9cdf0;}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--muted);margin-bottom:.8rem;}
+.tag{
+  display:inline-block;font-size:.78rem;background:#eef0ff;color:var(--brand);
+  border-radius:999px;padding:.15rem .7rem;margin:0 .35rem .35rem 0;cursor:pointer;
+  border:1px solid #dfe2fb;
+}
+.tag:hover,.tag:focus{background:var(--brand);color:#fff;outline:none;}
+.tag.active{background:var(--brand);color:#fff;}
+
+/* 数据 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem;}
+.stats strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);}
+.stats span{color:var(--muted);font-size:.88rem;}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* 服务 */
+.service-list{padding-left:1.1rem;color:var(--muted);}
+.service-list li{margin-bottom:.5rem;}
+
+/* 作品 */
+.work{overflow:hidden;padding:0;}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease;}
+.work:hover img{transform:scale(1.04);}
+.work-body{padding:1.2rem 1.3rem 1.4rem;}
+.meta{font-size:.8rem;color:var(--muted);letter-spacing:.03em;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid #d6d9f3;padding-left:1.4rem;}
+.timeline li{margin-bottom:1.4rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.1rem;top:.45rem;width:13px;height:13px;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #e6e0c9;
+}
+.timeline h3{margin-bottom:.2rem;font-size:1rem;}
+.timeline span{color:var(--brand-2);font-weight:700;font-size:.85rem;}
+.timeline p{color:var(--muted);margin:0;}
+
+/* 搜索过滤 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input{
+  flex:1;min-width:200px;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+#filterMsg{font-size:.88rem;color:var(--muted);width:100%;}
+.no-result{display:none;color:var(--muted);font-style:normal;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f8ff;}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);}
+.faq-item.open .faq-a{max-height:340px;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;}
+
+/* 互动条 */
+.actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink);
+  display:inline-flex;gap:.4rem;align-items:center;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.act-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(130deg,#272a63,#3b3f8f);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.8rem);
+}
+.subscribe p{color:#dcdefa;}
+.sub-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem;}
+.sub-form input{
+  flex:1;min-width:220px;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  padding:.7rem .9rem;font-size:.95rem;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.form-msg{font-size:.9rem;color:#ffe6a8;min-height:1.4em;margin-top:.6rem;}
+
+/* 页脚 */
+footer{background:#1e2140;color:#c8cbe6;padding:2.6rem 0 1.4rem;}
+footer a{color:#e7e9ff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;font-size:.92rem;}
+.copy{border-top:1px solid #33375e;padding-top:1rem;font-size:.85rem;color:#9fa3c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+@media(max-width:768px){.foot-grid{grid-template-columns:1fr;}}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(30,33,64,.3);
+}
+#toTop.show{display:block;}
+#toTop:hover{background:var(--brand-2);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1e2140;color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  max-width:88vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,22,48,.6);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal.show{display:flex;}
+.modal-inner{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-inner h3{margin-top:0;}
+.modal-close{
+  float:right;background:#eef0ff;border:0;border-radius:8px;padding:.3rem .7rem;
+  cursor:pointer;color:var(--brand);font-weight:700;
+}
+.modal-close:hover{background:#dfe2fb;}
+.modal-inner textarea,.modal-inner input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.95rem;font-family:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-inner textarea{min-height:110px;resize:vertical;}
+.modal-inner textarea:focus,.modal-inner input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+
+.hidden-by-filter{display:none !important;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="container nav-wrap">
+    <div class="logo">午夜传媒<span>有限公司</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">业务服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+      <input type="search" id="searchInput" placeholder="搜索作品与资讯" aria-label="搜索作品与资讯">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">内容驱动 · 品牌生长</span>
+        <h1 id="heroTitle">午夜传媒有限公司：让好内容被看见</h1>
+        <p>午夜传媒有限公司以内容创作与品牌传播为核心，覆盖影视制作、短视频策划、整合营销与城市文化内容。我们相信，真正有力量的传播来自长期主义与专业分工，用影像与叙事把品牌价值讲清楚、讲动人。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <button class="btn btn-ghost" type="button" id="joinBtn">合作咨询</button>
+        </div>
+        <div class="actions">
+          <button class="act-btn" type="button" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span id="likeCount">1286</span></button>
+          <button class="act-btn" type="button" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+          <button class="act-btn" type="button" id="shareBtn">分享提示</button>
+          <button class="act-btn" type="button" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="午夜传媒有限公司摄影团队在夜色中拍摄城市影像" width="900" height="600" loading="eager">
+        <figcaption>午夜传媒有限公司 · 夜色城市影像项目现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于品牌</span>
+        <h2 id="aboutTitle">午夜传媒有限公司的专业底色</h2>
+        <p>午夜传媒有限公司成立于2016年，是一支由导演、编剧、摄影师、策划与数据分析师组成的复合型团队。我们以“内容即资产”为方法论，从策略到执行打通品牌传播的完整链路，服务范围涵盖品牌广告片、企业形象片、短视频矩阵、纪录片与线下内容活动。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>策略先行</h3>
+          <p>项目启动阶段，午夜传媒有限公司会完成受众洞察、传播目标拆解与内容主题规划，避免“拍了却没讲清楚”的常见问题，让每条内容都指向明确的品牌记忆点。</p>
+        </article>
+        <article class="card">
+          <h3>影像专业</h3>
+          <p>摄影组配置电影级设备与灯光方案，后期团队负责调色、混音与字幕规范，午夜传媒有限公司以稳定的交付流程保证成片质感与上线节奏。</p>
+        </article>
+        <article class="card">
+          <h3>长期陪伴</h3>
+          <p>内容不是一次性消耗品。午夜传媒有限公司以季度为单位维护品牌内容日历，持续积累素材资产，让每一次发布都建立在上一轮数据反馈之上。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.8rem">
+        <div><strong>10</strong><span>年内容行业经验</span></div>
+        <div><strong>360+</strong><span>累计交付内容项目</span></div>
+        <div><strong>48</strong><span>长期合作品牌客户</span></div>
+        <div><strong>26</strong><span>专业创作与运营成员</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">业务服务</span>
+        <h2 id="servicesTitle">午夜传媒有限公司能为你做什么</h2>
+        <p>无论是一次品牌形象升级，还是常态化的短视频运营，午夜传媒有限公司都能提供模块化、可组合的服务方案。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>品牌广告与形象片</h3>
+          <p>从脚本共创到成片交付，覆盖品牌故事片、产品发布片、企业年度形象片。午夜传媒有限公司在前期会输出分镜脚本与视觉参考板，保证品牌方在拍前就看清成片方向。</p>
+          <ul class="service-list">
+            <li>创意脚本与分镜设计</li>
+            <li>拍摄执行与美术置景</li>
+            <li>调色、混音与多版本剪辑</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>短视频内容运营</h3>
+          <p>面向品牌账号的持续内容供给，涉及选题库搭建、达人共创、投放素材批量生产。午夜传媒有限公司以周为单位复盘数据，动态调整内容比例与口播结构。</p>
+          <ul class="service-list">
+            <li>账号定位与内容日历</li>
+            <li>口播、剧情、探店等多元选题</li>
+            <li>数据复盘与素材二次利用</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>整合营销传播</h3>
+          <p>将内容、渠道与线下活动打通，形成一次campaign的完整节奏。午夜传媒有限公司擅长在预算有限的前提下，用内容组合拳放大品牌声量。</p>
+          <ul class="service-list">
+            <li>传播主题与话题设计</li>
+            <li>媒体与达人资源协同</li>
+            <li>传播效果指标跟踪</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>城市与人文纪录内容</h3>
+          <p>以城市夜间文化、街区故事、匠人生活为题材的纪实影像。午夜传媒有限公司的纪录片组长期观察城市空间的日常变化，为城市品牌与文化机构提供有温度的叙事内容。</p>
+          <ul class="service-list">
+            <li>纪录片策划与长期拍摄</li>
+            <li>人物访谈与口述史整理</li>
+            <li>展陈影像与活动物料</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">代表作品</span>
+        <h2 id="worksTitle">午夜传媒有限公司的作品档案</h2>
+        <p>下面是午夜传媒有限公司近年参与的内容项目，按类型做了标签归类，你可以通过搜索或标签筛选快速找到感兴趣的方向。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="workSearch" placeholder="输入关键词，如「城市」「品牌」「纪录」" aria-label="搜索作品">
+        <button class="tag active" type="button" data-tag="all">全部</button>
+        <button class="tag" type="button" data-tag="品牌片">品牌片</button>
+        <button class="tag" type="button" data-tag="短视频">短视频</button>
+        <button class="tag" type="button" data-tag="纪录">纪录</button>
+        <button class="tag" type="button" data-tag="城市">城市</button>
+        <span id="filterMsg" role="status" aria-live="polite"></span>
+      </div>
+      <div class="grid g3" id="workGrid">
+        <article class="card work" data-tags="品牌片 城市">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司品牌广告片拍摄现场的电影摄影机" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">品牌片 · 2026</span>
+            <h3>城市夜行品牌形象片</h3>
+            <p>为生活方式品牌打造的三分钟形象片，以夜色下的城市移动为线索，串联产品使用场景，上线后获得多个平台内容推荐。</p>
+            <span class="tag" data-tag="品牌片">品牌片</span><span class="tag" data-tag="城市">城市</span>
+          </div>
+        </article>
+        <article class="card work" data-tags="短视频 品牌片">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司短视频团队在街头拍摄口播内容" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">短视频 · 2026</span>
+            <h3>春日街区口播系列</h3>
+            <p>围绕街区生活方式制作的十二支口播短片，午夜传媒有限公司负责选题、脚本与拍摄执行，单支平均完播表现稳定。</p>
+            <span class="tag" data-tag="短视频">短视频</span><span class="tag" data-tag="品牌片">品牌片</span>
+          </div>
+        </article>
+        <article class="card work" data-tags="纪录 城市">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司纪录片项目拍摄的夜间城市天际线" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">纪录 · 2025</span>
+            <h3>午夜街角人物志</h3>
+            <p>六集城市人物纪录短片，记录夜间工作者与街区小店的故事。午夜传媒有限公司承担导演、摄影与后期全流程制作。</p>
+            <span class="tag" data-tag="纪录">纪录</span><span class="tag" data-tag="城市">城市</span>
+          </div>
+        </article>
+        <article class="card work" data-tags="品牌片">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司为企业拍摄的办公空间形象画面" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">品牌片 · 2025</span>
+            <h3>科技企业年度形象片</h3>
+            <p>以“把复杂讲简单”为主题的企业形象片，午夜传媒有限公司通过访谈与产品场景交叉剪辑，呈现研发团队的日常。</p>
+            <span class="tag" data-tag="品牌片">品牌片</span>
+          </div>
+        </article>
+        <article class="card work" data-tags="短视频 城市">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司短视频拍摄的咖啡馆探店场景" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">短视频 · 2025</span>
+            <h3>街区小店探店合辑</h3>
+            <p>八支探店短片组成的城市小店合辑，午夜传媒有限公司以轻量团队完成拍摄，兼顾真实感与画面完成度。</p>
+            <span class="tag" data-tag="短视频">短视频</span><span class="tag" data-tag="城市">城市</span>
+          </div>
+        </article>
+        <article class="card work" data-tags="纪录 品牌片">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="午夜传媒有限公司纪录片拍摄的影院放映画面" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="meta">纪录 · 2024</span>
+            <h3>影像工作者的日常</h3>
+            <p>关于幕后创作过程的纪录短片，午夜传媒有限公司以自记录方式呈现项目筹备、勘景与拍摄现场的真实状态。</p>
+            <span class="tag" data-tag="纪录">纪录</span><span class="tag" data-tag="品牌片">品牌片</span>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="grid g2" style="align-items:start">
+        <div>
+          <span class="eyebrow">发展历程</span>
+          <h2 id="journeyTitle">午夜传媒有限公司的十年路径</h2>
+          <p>从一间小型剪辑工作室，到具备完整内容生产链路的传媒公司，午夜传媒有限公司的成长来自一次次项目中的复盘与迭代。</p>
+          <ul class="timeline">
+            <li>
+              <span>2016</span>
+              <h3>工作室起步</h3>
+              <p>以短片与活动现场记录为主要业务，团队三人，逐步积累影像制作流程经验。</p>
+            </li>
+            <li>
+              <span>2018</span>
+              <h3>进入品牌内容</h3>
+              <p>开始承接企业形象片与产品广告片，午夜传媒有限公司建立标准化的前期沟通文档体系。</p>
+            </li>
+            <li>
+              <span>2021</span>
+              <h3>组建短视频团队</h3>
+              <p>面向品牌账号提供常态化内容供给，形成选题、拍摄、后期、复盘四条并行工作流。</p>
+            </li>
+            <li>
+              <span>2023</span>
+              <h3>纪录片方向拓展</h3>
+              <p>城市人文纪录项目上线，午夜传媒有限公司开始与城市文化机构展开长期内容合作。</p>
+            </li>
+            <li>
+              <span>2026</span>
+              <h3>整合传播升级</h3>
+              <p>将内容生产与传播策略更紧密地结合，为品牌提供从创意到扩散的完整解决方案。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="午夜传媒有限公司创作会议中的团队讨论场景" width="900" height="600" loading="lazy">
+          <div style="padding:1.3rem">
+            <h3>创作方法：先想清楚，再拍漂亮</h3>
+            <p>午夜传媒有限公司在每次项目启动时都会确认三件事：这次内容服务谁、希望被记住什么、上线后如何衡量效果。三问明确之后，创意才有落点，预算也花得更有效率。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">行业观察</span>
+        <h2 id="insightTitle">午夜传媒有限公司的内容观察笔记</h2>
+        <p>我们把这些年在项目里学到的东西整理成短笔记，希望能给正在做品牌内容的同行一些参考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="meta">观察 · 品牌内容</span>
+          <h3>品牌片时长不是关键</h3>
+          <p>片长从来不是决定传播效果的第一变量，观众愿不愿意看下去，取决于前五秒有没有给出一个值得停留的理由。午夜传媒有限公司在剪辑阶段会优先处理开头结构。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察 · 短视频</span>
+          <h3>系列感比单条爆款更稳</h3>
+          <p>单条内容的偶然性很高，但一个有统一视觉与叙事节奏的系列，会让观众形成稳定预期。这也是午夜传媒有限公司建议品牌优先搭内容日历的原因。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察 · 纪录影像</span>
+          <h3>真实场景自带说服力</h3>
+          <p>当人物在熟悉的环境里讲述自己的日常，画面里的细节会替品牌完成背书。这类内容制作周期更长，但留存价值也更高。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察 · 团队协作</span>
+          <h3>前期沟通决定一半质量</h3>
+          <p>很多返工来自理解偏差，而不是技术问题。午夜传媒有限公司用视觉参考板与分镜脚本对齐预期，把沟通成本放在拍摄之前解决。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察 · 素材资产</span>
+          <h3>一次拍摄，多轮使用</h3>
+          <p>同一组拍摄素材可以被拆成短片、图文、海报与线下物料。建立清晰的素材命名与归档规范，是内容团队提升效率的低成本方式。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察 · 城市内容</span>
+          <h3>街区故事值得慢慢拍</h3>
+          <p>城市更新让许多街区快速变化，现在拍下的画面几年后就成了档案。午夜传媒有限公司的纪录组会持续跟进熟悉的街区与人物。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">与午夜传媒有限公司合作常被问到的问题</h2>
+        <p>如果你还有其他疑问，可以通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条品牌形象片的常规周期是多久？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从需求沟通到成片交付通常需要四到六周，包含前期策划、分镜确认、拍摄执行与后期制作。如果涉及多地拍摄或复杂置景，午夜传媒有限公司会提前给出更详细的时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频合作是按条报价还是按月合作？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两种方式都可以。单条合作适合阶段性测试内容方向，按月合作更适合需要稳定更新的品牌账号。午夜传媒有限公司会根据内容类型与拍摄复杂度给出组合方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持异地拍摄与远程沟通？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。前期策划与脚本沟通可以线上完成，拍摄阶段由项目组到现场执行。午夜传媒有限公司在外地项目中会安排前期勘景，降低现场不确定性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材版权与二次使用如何约定？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目合同中会明确成片与素材的使用范围、授权期限与使用渠道。未经约定，午夜传媒有限公司不会将品牌素材用于其他商业用途。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="subscribe">
+        <h2 id="contactTitle" style="color:#fff">和午夜传媒有限公司聊聊你的下一个项目</h2>
+        <p>留下你的联系方式与内容方向，我们会在工作日尽快回复，安排一次不收费的需求沟通。</p>
+        <form class="sub-form" id="contactForm" onsubmit="return false;">
+          <input type="text" id="contactName" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="text" id="contactInfo" placeholder="手机或邮箱" aria-label="手机或邮箱" required>
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <div class="actions">
+          <button class="act-btn" type="button" id="feedbackBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">意见反馈</button>
+          <button class="act-btn" type="button" id="authorBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">了解团队</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>午夜传媒有限公司</h3>
+        <p>午夜传媒有限公司专注内容创作与品牌传播，以影像叙事连接品牌与人群，提供广告片、短视频与纪录内容的一站式服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#services">业务服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>商务邮箱：hello@midnightmedia.example</li>
+          <li>合作时间：周一至周五 10:00–19:00</li>
+          <li>办公地址：城市创意园区 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 午夜传媒有限公司　保留所有权利</span>
+      <span>内容创作 · 品牌传播 · 影视制作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "午夜传媒有限公司",
+  "alternateName": "午夜传媒",
+  "url": "https://www.midnightmedia.example",
+  "description": "午夜传媒有限公司专注内容创作、品牌传播与影视制作，提供广告片、短视频与纪录内容的一站式服务。",
+  "foundingDate": "2016",
+  "email": "hello@midnightmedia.example",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "城市创意园区",
+    "addressCountry": "CN"
+  },
+  "sameAs": []
+}
+</script>
+<script>
+(function(){
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var workGrid = document.getElementById('workGrid');
+  var workCards = Array.prototype.slice.call(workGrid.querySelectorAll('.work'));
+  var workSearch = document.getElementById('workSearch');
+  var filterMsg = document.getElementById('filterMsg');
+  var noResult = document.getElementById('noResult');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .tag'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = workSearch.value.trim().toLowerCase();
+    var shown = 0;
+    workCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.classList.toggle('hidden-by-filter', !ok);
+      if(ok) shown++;
+    });
+    if(kw){
+      filterMsg.textContent = '关键词「' + workSearch.value.trim() + '」找到 ' + shown + ' 个作品';
+    }else{
+      filterMsg.textContent = '当前共显示 ' + shown + ' 个作品';
+    }
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  workSearch.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter();
+    });
+  });
+  // 作品卡片内标签联动
+  workGrid.addEventListener('click', function(e){
+    var t = e.target.closest('.tag');
+    if(!t) return;
+    var val = t.getAttribute('data-tag');
+    if(!val) return;
+    tagButtons.forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-tag') === val);
+    });
+    activeTag = val;
+    applyFilter();
+  });
+  applyFilter();
+
+  // 顶部搜索：滚动到作品区并过滤
+  document.getElementById('searchForm').addEventListener('submit', function(){
+    var v = document.getElementById('searchInput').value.trim();
+    workSearch.value = v;
+    activeTag = 'all';
+    tagButtons.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-tag') === 'all'); });
+    applyFilter();
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    toast(v ? '已按关键词筛选作品' : '已显示全部作品');
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢你的喜欢' : '已取消喜欢');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+    toast(faved ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, text:'午夜传媒有限公司 · 内容创作与品牌传播', url:location.href}).catch(function(){});
+    }else{
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    var done = function(){ toast('链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // FAQ
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 联系表单
+  document.getElementById('contactForm').addEventListener('submit', function(){
+    var name = document.getElementById('contactName').value.trim();
+    var info = document.getElementById('contactInfo').value.trim();
+    var msg = document.getElementById('formMsg');
+    if(name.length < 2){
+      msg.textContent = '请填写至少两个字的称呼。';
+      return;
+    }
+    if(info.length < 4){
+      msg.textContent = '请填写有效的手机号或邮箱。';
+      return;
+    }
+    msg.textContent = '提交成功，午夜传媒有限公司会尽快与你联系。';
+    this.reset();
+    toast('咨询已提交');
+  });
+
+  // 弹窗
+  var modal = document.getElementById('infoModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('合作咨询', '<p>午夜传媒有限公司接受品牌广告片、短视频运营、纪录内容与整合传播项目的合作咨询。</p><p>你可以通过页面底部表单留下联系方式，或发送邮件至 hello@midnightmedia.example，我们会在工作日回复。</p>');
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于团队', '<p>午夜传媒有限公司现有二十六名成员，分为创意策划、拍摄制作、后期与内容运营四个小组。</p><p>导演组负责叙事结构与现场调度，摄影组负责画面与灯光方案，后期组负责剪辑调色与音频，运营组负责选题与数据复盘。四个小组在项目制中协同工作。</p>');
+  });
+
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  feedbackBtn.addEventListener('click', function(){
+    openModal('意见反馈', '<p>如果页面内容或服务信息有任何问题，欢迎告诉我们。</p><textarea id="fbText" placeholder="请描述你的反馈内容"></textarea><button class="btn btn-primary" type="button" id="fbSubmit">提交反馈</button>');
+    document.getElementById('fbSubmit').addEventListener('click', function(){
+      var v = document.getElementById('fbText').value.trim();
+      if(v.length < 4){
+        toast('请填写至少四个字的反馈内容');
+        return;
+      }
+      closeModal();
+      toast('反馈已收到，感谢你的建议');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
