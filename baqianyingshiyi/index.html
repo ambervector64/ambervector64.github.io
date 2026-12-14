@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八仟影视_影视制作公司_宣传片拍摄团队</title>
+<meta name="description" content="八仟影视是一家专注品牌宣传片、企业纪录片与短视频内容制作的影视公司，提供从策划、拍摄到后期剪辑调色的全流程服务，用影像讲述品牌故事。">
+<meta name="keywords" content="八仟影视,影视制作公司,宣传片拍摄,企业纪录片,短视频制作,视频后期">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#1d4ed8;
+  --c-primary-dark:#173aa0;
+  --c-accent:#f59e0b;
+  --c-ink:#16213c;
+  --c-ink-soft:#4a5568;
+  --c-bg:#f5f7fc;
+  --c-card:#ffffff;
+  --c-line:#dfe5f2;
+  --c-tag:#eaf0ff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,33,60,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--c-ink)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  background:var(--c-primary);color:#fff;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn:hover,.btn:focus-visible{background:var(--c-primary-dark);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--c-primary);border-color:var(--c-primary)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--c-tag)}
+.skip{position:absolute;left:-999px;top:0}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(245,247,252,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-weight:800;font-size:1.35rem;color:var(--c-primary);letter-spacing:.06em;display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c-accent);display:inline-block;transform:rotate(45deg)}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{padding:.45rem .8rem;border-radius:8px;font-size:.93rem;color:var(--c-ink-soft);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--c-tag);color:var(--c-primary)}
+.nav-links a.active{color:var(--c-primary);font-weight:600}
+.nav-actions{display:flex;gap:.6rem;align-items:center}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--c-line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--c-ink)}
+@media(max-width:900px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--c-line);padding:.6rem 5%;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .5rem;border-radius:6px}
+  .menu-toggle{display:block}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0d1b3e 0%,#1d4ed8 55%,#2f6bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(245,158,11,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.hero p.lead{color:#dbe5ff;margin:1rem 0 1.6rem;font-size:1.03rem;max-width:34rem}
+.hero .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero .tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.28rem .8rem;border-radius:999px;font-size:.83rem}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 3rem}
+  .hero-figure{order:-1}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-2rem;position:relative;z-index:5}
+.stat{background:var(--c-card);border-radius:var(--radius);padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);border:1px solid var(--c-line)}
+.stat b{display:block;font-size:1.6rem;color:var(--c-primary)}
+.stat span{font-size:.85rem;color:var(--c-ink-soft)}
+@media(max-width:768px){.stats{grid-template-columns:repeat(2,1fr);margin-top:1.2rem}}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{margin-bottom:.5rem}
+.sec-head p{color:var(--c-ink-soft);font-size:.98rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--c-accent);margin-bottom:.4rem;text-transform:uppercase}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.about-text p{color:var(--c-ink-soft);margin-bottom:1rem}
+.about-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem}
+.about-list li::before{content:"✓";color:#fff;background:var(--c-primary);width:1.3rem;height:1.3rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;flex:0 0 auto;margin-top:.3rem}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* services filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--c-ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.chip.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(22,33,60,.04);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{color:var(--c-ink)}
+.card-body p{color:var(--c-ink-soft);font-size:.9rem}
+.card-meta{font-size:.8rem;color:var(--c-primary);font-weight:600;letter-spacing:.04em}
+.card-none{text-align:center;color:var(--c-ink-soft);padding:2rem;display:none}
+@media(max-width:1024px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
+
+/* works list */
+.works{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.works figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.work-items{display:grid;gap:1rem}
+.work-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:1rem 1.15rem;display:flex;gap:1rem;align-items:center;transition:.25s}
+.work-item:hover{border-color:var(--c-primary);transform:translateX(4px)}
+.work-item .no{font-weight:800;color:var(--c-primary);font-size:1.15rem;flex:0 0 auto}
+.work-item div p{font-size:.88rem;color:var(--c-ink-soft)}
+@media(max-width:860px){.works{grid-template-columns:1fr}}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--c-line);padding:1.4rem 1.2rem;position:relative;transition:.25s}
+.step:hover{border-color:var(--c-primary);box-shadow:var(--shadow)}
+.step b{display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--c-tag);color:var(--c-primary);font-size:.95rem;margin-bottom:.7rem}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.87rem;color:var(--c-ink-soft)}
+@media(max-width:1024px){.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.process{grid-template-columns:1fr}}
+
+/* insights / articles */
+.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.article{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/9;object-fit:cover}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body time{font-size:.78rem;color:var(--c-ink-soft)}
+.article-body h3{font-size:1.03rem}
+.article-body p{font-size:.88rem;color:var(--c-ink-soft);flex:1}
+.link-more{color:var(--c-primary);font-size:.88rem;font-weight:600;cursor:pointer;background:none;border:none;text-align:left;padding:0;font-family:inherit}
+.link-more:hover,.link-more:focus-visible{text-decoration:underline;outline:none}
+@media(max-width:1024px){.insights{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.insights{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:52rem;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:600;color:var(--c-ink);
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;text-align:left;
+}
+.faq-q:hover{color:var(--c-primary)}
+.faq-q .ico{transition:transform .25s;color:var(--c-primary);font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--c-ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:16rem}
+
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;justify-content:center}
+.pill{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--c-line);background:#fff;
+  border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;cursor:pointer;color:var(--c-ink-soft);transition:.2s;
+  font-family:inherit;
+}
+.pill:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.pill.liked{background:#fff1f1;border-color:#f87171;color:#dc2626}
+.pill.saved{background:#fffbeb;border-color:var(--c-accent);color:#b45309}
+
+/* contact */
+.contact{background:linear-gradient(120deg,#0d1b3e,#1d4ed8);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#d6e0ff;font-size:.95rem;margin-top:.6rem}
+.contact-info{display:grid;gap:.6rem;margin-top:1.2rem;font-size:.92rem;color:#e6ecff}
+.contact form{display:grid;gap:.7rem;background:rgba(255,255,255,.08);padding:1.3rem;border-radius:16px;border:1px solid rgba(255,255,255,.18)}
+.contact label{font-size:.83rem;color:#dce5ff}
+.contact input,.contact textarea{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.95);font-family:inherit;font-size:.92rem;color:var(--c-ink);
+}
+.contact input:focus,.contact textarea:focus{outline:2px solid var(--c-accent);outline-offset:1px}
+.contact .btn{background:var(--c-accent);color:#221400;font-weight:700}
+.contact .btn:hover{background:#ffb020}
+.form-note{font-size:.82rem;color:#c9d7ff;min-height:1.2rem}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:#0c1530;color:#b9c4e0;padding:2.6rem 0 1.6rem;margin-top:2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{color:#93a2c8;font-size:.87rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8b99bd;font-size:.82rem}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,130%);
+  background:#16213c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .35s;z-index:200;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,21,48,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;padding:1.6rem;max-width:32rem;width:100%;max-height:85vh;overflow:auto;box-shadow:var(--shadow)}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--c-ink-soft);font-size:.92rem;margin-bottom:.9rem}
+.modal .close{float:right;background:none;border:none;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--c-ink-soft)}
+.modal .close:hover{color:var(--c-primary)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(29,78,216,.35);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--c-primary-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="八仟影视首页">八仟影视</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">影视服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insights">行业洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn">预约沟通</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">Brand Film Studio</span>
+      <h1>八仟影视，以专业影像讲好每一个品牌故事</h1>
+      <p class="lead">八仟影视是一家专注品牌视觉内容的影视制作公司，从创意策划、脚本分镜到拍摄执行与后期调色，为成长型企业提供宣传片、企业纪录片、短视频与产品影像的一站式解决方案。</p>
+      <div class="tags">
+        <span>品牌宣传片</span><span>企业纪录片</span><span>产品短视频</span><span>后期调色</span><span>航拍实景</span>
+      </div>
+      <a href="#services" class="btn">查看影视服务</a>
+      <a href="#works" class="btn ghost" style="margin-left:.6rem">浏览代表作品</a>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="八仟影视拍摄团队在剧组现场架设摄影机进行品牌宣传片拍摄" loading="eager" width="900" height="675">
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>260+</b><span>交付影像项目</span></div>
+    <div class="stat"><b>12</b><span>行业覆盖领域</span></div>
+    <div class="stat"><b>8年</b><span>影视制作经验</span></div>
+    <div class="stat"><b>96%</b><span>客户复购与转介</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">About Us</span>
+      <h2>关于八仟影视：一支懂商业也懂镜头的制作团队</h2>
+      <p>八仟影视坚持“先想清楚，再拍出来”的创作方法，让每一帧画面都服务于品牌表达。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>八仟影视成立于品牌内容需求快速增长的时代，核心成员来自影视制作、广告策划与新媒体运营领域。我们既熟悉镜头语言的表达节奏，也理解企业在传播预算、投放周期与内容复用上的真实诉求，因此在项目开始前，八仟影视会先与客户共同梳理品牌定位、目标受众与传播场景，再决定影片的叙事结构与视觉风格。</p>
+        <p>在八仟影视的制作体系里，一支宣传片并不是孤立的作品，而是一套可拆解的内容资产：主片用于招商与官网展示，竖版短片用于社交平台传播，拍摄素材还能沉淀为长期使用的视觉素材库。我们以这样的全局视角规划每一次拍摄，让影视投入获得更长的使用周期。</p>
+        <ul class="about-list">
+          <li>自有导演、摄影、灯光与后期团队，减少中间沟通损耗</li>
+          <li>标准化分镜与拍摄清单，让每一个镜头都有明确目的</li>
+          <li>支持实景拍摄、棚拍、航拍与三维动画多种呈现方式</li>
+          <li>交付含主片、竖版切片与图文素材的整合内容包</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="八仟影视创作团队在会议室讨论宣传片分镜脚本与拍摄方案" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:#eef2fb">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2>八仟影视的核心服务</h2>
+      <p>按内容类型筛选，查看八仟影视在不同传播场景下的影视制作服务。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="影视服务筛选">
+      <button class="chip active" data-filter="all">全部服务</button>
+      <button class="chip" data-filter="brand">品牌宣传</button>
+      <button class="chip" data-filter="doc">纪录影像</button>
+      <button class="chip" data-filter="short">短视频</button>
+      <button class="chip" data-filter="post">后期制作</button>
+    </div>
+    <div class="cards" id="serviceCards">
+      <article class="card" data-cat="brand">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="八仟影视为制造企业拍摄品牌形象宣传片的工厂实景镜头" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">品牌宣传</span>
+          <h3>企业形象宣传片</h3>
+          <p>从企业愿景提炼叙事主线，用人物、场景与细节呈现品牌气质，适合官网首页、招商路演与展会循环播放。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="doc">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="八仟影视纪录片摄制组在户外跟拍人物访谈的真实场景" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">纪录影像</span>
+          <h3>企业纪录片</h3>
+          <p>以真实人物与时间线为骨架，记录企业发展历程与工匠故事，为品牌沉淀可长期传播的内容资产。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="short">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="八仟影视团队使用手机支架拍摄竖版产品短视频内容" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">短视频</span>
+          <h3>产品与种草短视频</h3>
+          <p>针对社交平台算法节奏设计前3秒钩子与卖点结构，一次拍摄产出多条竖版切片，提升内容更新效率。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="post">
+        <img src="https://images.unsplash.com/photo-1574717024453-354056afd6fc?auto=format&fit=crop&w=700&q=70" alt="八仟影视后期调色师在剪辑台前进行影片色彩校正与音频处理" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">后期制作</span>
+          <h3>剪辑调色与包装</h3>
+          <p>含粗剪、精剪、色彩校正、字幕动效与混音处理，让影片节奏与品牌视觉规范保持一致。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="brand">
+        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=70" alt="八仟影视在大型活动会场布设多机位进行现场直播拍摄" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">品牌宣传</span>
+          <h3>活动与发布会影像</h3>
+          <p>多机位现场记录、快速精剪与当日快讯输出，让活动热度在传播窗口内得到充分释放。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="doc">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="八仟影视导演与客户在分镜会议中沟通纪录片拍摄细节" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-meta">纪录影像</span>
+          <h3>人物访谈与口述史</h3>
+          <p>通过访谈布光与多机位取景，记录创始人、技术专家与一线员工的故事，构建有温度的品牌叙事。</p>
+        </div>
+      </article>
+    </div>
+    <p class="card-none" id="cardNone">该分类下暂无更多项目。</p>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Selected Works</span>
+      <h2>八仟影视代表作品视角</h2>
+      <p>不同行业的影像，需要不同的节奏与色彩。以下为八仟影视近年的项目类型切片。</p>
+    </div>
+    <div class="works">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="八仟影视摄影指导在片场调整摄影机参数完成品牌影片拍摄" loading="lazy" width="900" height="675">
+      </figure>
+      <div class="work-items">
+        <div class="work-item">
+          <span class="no">01</span>
+          <div><h3>智能制造成长纪实</h3><p>以车间一线的技术工人为主角，用微距镜头呈现精密零件的加工细节，展现制造业的工艺厚度。</p></div>
+        </div>
+        <div class="work-item">
+          <span class="no">02</span>
+          <div><h3>城市生活品牌短片</h3><p>跟随三位普通使用者的一天，用自然光与手持镜头传递产品的日常温度，适配社交平台投放。</p></div>
+        </div>
+        <div class="work-item">
+          <span class="no">03</span>
+          <div><h3>农产品产地纪录</h3><p>深入产地记录四季劳作，以长镜头与同期声构建信任感，用于品牌溯源与电商详情页。</p></div>
+        </div>
+        <div class="work-item">
+          <span class="no">04</span>
+          <div><h3>科技企业发布会影片</h3><p>以三维动画结合实拍，解释产品结构与技术路径，让复杂信息在90秒内被观众理解。</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="engage">
+      <button class="pill" id="likeBtn" aria-pressed="false">♥ <span id="likeNum">128</span> 人喜欢这份片单</button>
+      <button class="pill" id="saveBtn" aria-pressed="false">☆ 收藏作品集</button>
+      <button class="pill" id="shareBtn">分享给同事</button>
+      <button class="pill" id="copyBtn">复制页面链接</button>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="background:#eef2fb">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Workflow</span>
+      <h2>八仟影视的四步制作流程</h2>
+      <p>每个环节都有明确的交付节点与确认机制，让影视制作变得可预期。</p>
+    </div>
+    <div class="process">
+      <div class="step">
+        <b>1</b>
+        <h3>需求梳理与创意策划</h3>
+        <p>明确传播目标、受众与投放渠道，输出创意方向与影片结构提案，确定叙事主线。</p>
+      </div>
+      <div class="step">
+        <b>2</b>
+        <h3>脚本分镜与拍摄筹备</h3>
+        <p>细化脚本、分镜、场景清单与通告单，同步完成场地勘景、演员与器材准备。</p>
+      </div>
+      <div class="step">
+        <b>3</b>
+        <h3>现场拍摄与素材管理</h3>
+        <p>按分镜执行拍摄，同步进行素材备份与场记整理，确保后期剪辑信息完整可用。</p>
+      </div>
+      <div class="step">
+        <b>4</b>
+        <h3>后期制作与交付验收</h3>
+        <p>完成粗剪、精剪、调色、包装与混音，按渠道输出不同版本并归档源素材。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="insights">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Insights</span>
+      <h2>八仟影视的行业观察</h2>
+      <p>关于影视制作、品牌内容与传播效率的一些实践笔记。</p>
+    </div>
+    <div class="insights">
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=70" alt="导演监视器前的画面构图，体现八仟影视对宣传片镜头语言的研究" loading="lazy" width="700" height="394">
+        <div class="article-body">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>宣传片的前30秒，决定了观众是否继续看</h3>
+          <p>很多企业宣传片习惯从公司简介开始，而观众更关心“这与我有什么关系”。八仟影视在策划阶段会先设计一个与受众痛点相关的开场场景，再逐步引入品牌信息。</p>
+          <button class="link-more" data-article="宣传片的前30秒决定了观众是否继续看">阅读全文</button>
+        </div>
+      </article>
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="电影院放映厅内的光影氛围，呼应八仟影视对画面质感与调色的追求" loading="lazy" width="700" height="394">
+        <div class="article-body">
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <h3>一次拍摄，如何产出多平台可用的内容</h3>
+          <p>横版主片、竖版切片与图文素材可以在同一套拍摄计划中完成。关键在于拍摄前就规划好构图留白与素材冗余，让后期有足够的二次创作空间。</p>
+          <button class="link-more" data-article="一次拍摄如何产出多平台可用的内容">阅读全文</button>
+        </div>
+      </article>
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="后期工作室中多屏显示的剪辑软件界面，展示八仟影视的后期制作流程" loading="lazy" width="700" height="394">
+        <div class="article-body">
+          <time datetime="2026-09-15">2026年9月15日</time>
+          <h3>纪录片式访谈，为什么更适合B端品牌</h3>
+          <p>真实人物与真实场景带来的可信度，往往比精美的棚拍更有说服力。八仟影视在访谈类项目中会保留适度的环境音与停顿，让人物表达更自然。</p>
+          <button class="link-more" data-article="纪录片式访谈为什么更适合B端品牌">阅读全文</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#eef2fb">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-inline:auto">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于八仟影视的常见问题</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">八仟影视的制作周期通常需要多久？<span class="ico">+</span></button>
+        <div class="faq-a"><p>常规企业宣传片从需求确认到成片交付约需3至5周，其中策划与分镜约1周，拍摄1至2天，后期制作2周左右。若涉及多地取景、三维动画或复杂特效，周期会相应延长，八仟影视会在项目启动时给出详细排期表。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">预算有限的情况下，影视制作该如何取舍？<span class="ico">+</span></button>
+        <div class="faq-a"><p>八仟影视建议优先保证脚本与拍摄质量，把预算集中在最核心的叙事场景上，减少不必要的场景数量。剪辑与包装可以分阶段推进，先完成主片，后续再根据传播反馈追加竖版切片，这样资金使用效率更高。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄需要企业配合准备什么？<span class="ico">+</span></button>
+        <div class="faq-a"><p>企业方主要需要确认出镜人员、拍摄场地与时间窗口，并安排一位对接人协调现场。八仟影视会提前提供拍摄通告与场景清单，明确每个地点需要的环境布置与道具，尽量减少对日常经营的干扰。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片会提供哪些格式与版本？<span class="ico">+</span></button>
+        <div class="faq-a"><p>八仟影视默认交付横版主片的高清与压缩版本，并根据传播需求提供竖版短视频切片、封面图与字幕文件。源素材在项目结项后按约定归档保存，方便后续复用与二次剪辑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">异地项目可以合作吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可以。八仟影视支持异地拍摄，团队会根据拍摄地情况协调器材运输与本地协拍资源。前期沟通、分镜确认与后期审片均可通过线上完成，减少往返成本。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>让八仟影视为你的品牌拍一支片</h2>
+        <p>告诉我们你的行业、传播目标与大致排期，八仟影视会在一个工作日内回复，并提供针对性的影像方案建议。</p>
+        <div class="contact-info">
+          <span>合作咨询：hello@baqian-film.example</span>
+          <span>工作时间：周一至周六 09:30 — 18:30</span>
+          <span>服务范围：品牌宣传片 · 纪录片 · 短视频 · 后期制作</span>
+        </div>
+      </div>
+      <form id="contactForm" novalidate>
+        <label for="cname">称呼</label>
+        <input id="cname" name="name" type="text" placeholder="怎么称呼你" required>
+        <label for="cphone">联系方式</label>
+        <input id="cphone" name="phone" type="text" placeholder="手机或邮箱" required>
+        <label for="cmsg">项目简述</label>
+        <textarea id="cmsg" name="message" rows="3" placeholder="行业、影片类型、期望排期"></textarea>
+        <button type="submit" class="btn">提交需求</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">八仟影视</div>
+        <p>八仟影视专注品牌影像内容制作，以策划、拍摄与后期的一体化能力，为企业提供可长期复用的视觉资产。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">企业形象宣传片</a></li>
+          <li><a href="#services">企业纪录片</a></li>
+          <li><a href="#services">产品短视频</a></li>
+          <li><a href="#services">剪辑调色包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#about">关于八仟影视</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insights">行业洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">预约沟通</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 八仟影视 · 品牌影像内容制作</span>
+      <span>以影像记录品牌成长的每一步</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">详情</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "八仟影视",
+  "description": "八仟影视是一家专注品牌宣传片、企业纪录片与短视频内容制作的影视公司，提供策划、拍摄与后期一体化的影视制作服务。",
+  "url": "https://www.baqian-film.example/",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "knowsAbout": ["品牌宣传片", "企业纪录片", "短视频制作", "影视后期制作", "视频调色"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "business",
+    "email": "hello@baqian-film.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 服务筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#serviceCards .card');
+  var cardNone = document.getElementById('cardNone');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) visible++;
+      });
+      cardNone.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    likeNum.textContent = liked ? 129 : 128;
+    showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true':'false');
+    saveBtn.textContent = saved ? '★ 已收藏作品集' : '☆ 收藏作品集';
+    showToast(saved ? '作品集已收藏' : '已取消收藏');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'八仟影视', text:'品牌影像内容制作', url:location.href}).catch(function(){});
+    } else {
+      showToast('可复制链接分享给同事');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  // 文章弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var articleTexts = {
+    '宣传片的前30秒决定了观众是否继续看':'八仟影视的策划团队通常会在脚本第一页写下三个问题：观众是谁、他们此刻在担心什么、我们能给出什么答案。把这三点变成画面，而不是变成旁白，影片的开场就成立了。',
+    '一次拍摄如何产出多平台可用的内容':'在拍摄清单中增加横竖两个版本的取景，意味着现场只需多加十分钟，却能省下后期重拍的成本。八仟影视在筹备阶段会把这一项写进通告单，作为默认执行项。',
+    '纪录片式访谈为什么更适合B端品牌':'当客户面对的是采购负责人或技术决策者时，真实的生产场景与一线员工的讲述，比漂亮的航拍镜头更能建立信任。这也是八仟影视在B端项目中常用的叙事策略。'
+  };
+  document.querySelectorAll('.link-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-article');
+      openModal(key, articleTexts[key] || '内容整理中。');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 表单反馈
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    if(!name || !phone){
+      formNote.textContent = '请填写称呼与联系方式。';
+      return;
+    }
+    formNote.textContent = '需求已收到，八仟影视会尽快与你联系。';
+    showToast('提交成功，感谢你的信任');
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+
+</body>
+</html>
